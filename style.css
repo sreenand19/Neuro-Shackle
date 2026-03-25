@@ -1,0 +1,41 @@
+/* Timer box */
+#timer-box {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: rgba(30,30,47,0.9);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    z-index: 9999;
+}
+
+/* Block screen */
+#block-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.9);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    font-size: 30px;
+    z-index: 999999;
+}
+
+/* Animation */
+#block-screen h1 {
+    animation: shake 0.5s infinite alternate;
+}
+
+@keyframes shake {
+    from { transform: translateX(-5px); }
+    to { transform: translateX(5px); }
+}

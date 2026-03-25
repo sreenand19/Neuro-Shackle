@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  width: 250px;
+  background: #1e1e2f;
+  color: white;
+  padding: 10px;
+}
+
+input {
+  width: 80%;
+  padding: 5px;
+  margin: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#start { background: green; }
+#stop { background: red; }
+</style>
+</head>
+
+<body>
+
+<h3>🧠 Neural Shackle</h3>
+
+<input type="number" id="time" placeholder="Enter seconds">
+
+<button id="start">Start Focus</button>
+<button id="stop">Stop</button>
+
+<p id="score">Score: --</p>
+
+<script src="popup.js"></script>
+
+</body>
+</html>
